@@ -1,1 +1,1 @@
-Hier werden wir die Dokumentation unseres Projekts führen.
+Hier werden wir die Dokumentation unserer Challenge führen.
